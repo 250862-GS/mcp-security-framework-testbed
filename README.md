@@ -170,7 +170,7 @@ those files byte for byte.
 ## Citing this work
 
 AlKulaibi, G. S. (2026). *MCP Security Framework Detection Testbed*
-(Version 1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
+(Version 1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.25446337
 
 ## License
 
