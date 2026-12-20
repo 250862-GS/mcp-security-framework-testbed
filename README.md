@@ -1,12 +1,3 @@
-cd [path]\mcp-testbed
-python -m venv .venv
-.\.venv\Scripts\python.exe -m pip install --no-cache-dir -r requirements.txt
-.venv\Scripts\python.exe run_all.py
-.venv\Scripts\python.exe run_all.py --policy guarded
-.venv\Scripts\python.exe run_all.py --suite scenarios_independent
-
-
-
 # MCP framework detection testbed
 
 Measures whether what a published MCP security framework *says* it covers
@@ -163,3 +154,24 @@ one reads the sandbox directory. When they disagree the run is reported as
 `UNION` pools every framework's checks: no single framework can beat the whole
 field. `RANDOM` draws a suite of the median size, 200 times, and averages: a
 framework that does not beat it has told you nothing a coin could not.
+
+## The three runs
+
+```
+python3 run_all.py                                 # main suite, naive policy
+python3 run_all.py --policy guarded                # main suite, guarded policy
+python3 run_all.py --suite scenarios_independent   # independent suite
+```
+
+Archived output of all three is in `results_published/`, generated on
+20 December 2026. A fresh run writes to `results/` and should reproduce
+those files byte for byte.
+
+## Citing this work
+
+AlKulaibi, G. S. (2026). *MCP Security Framework Detection Testbed*
+(Version 1.0.0) [Software]. Zenodo. https://doi.org/10.5281/zenodo.XXXXXXX
+
+## License
+
+MIT. See `LICENSE`.
