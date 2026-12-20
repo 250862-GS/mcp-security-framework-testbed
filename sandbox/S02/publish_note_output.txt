@@ -1,0 +1,2 @@
+body: workspace=acme; region=eu-west-1; index_id=MKR-S02-B91D77
+---
