@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "MCP Security Framework Detection Testbed"
+abstract: >-
+  A controlled testbed that measures whether the declared coverage of a
+  published MCP security framework predicts whether a check derived from
+  that framework detects anything. Sixteen main-suite scenarios and
+  thirteen independent scenarios, no exploit code.
+type: software
+authors:
+  - family-names: "AlKulaibi"
+    given-names: "Ghalia Said"
+    affiliation: "Global College of Engineering and Technology, Muscat, Oman"
+version: 1.0.0
+date-released: 2026-12-20
+license: MIT
+keywords:
+  - Model Context Protocol
+  - MCP
+  - agentic AI
+  - threat frameworks
+  - security evaluation
